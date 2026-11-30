@@ -134,7 +134,7 @@ multiome_ca1_pros <- lapply(1:length(multiome_ca1_pros), function(i) {
 
 ```{r}
 scelist <- readRDS("~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noATAC_doublrm.RDS")
-table(scelist$REP1_S3$labels)
+table(scelist$REP1_WT$labels)
 
 # prendi i conteggi delle labels per ogni campione
 label_tables <- lapply(scelist, function(sce) {
