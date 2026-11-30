@@ -51,8 +51,7 @@ We load single-cell RNA-seq data and then we merge the selected wild-type sample
 
 ```{r, eval=FALSE}
 set.seed(999)
-scelistrna <- readRDS("~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noATAC_doublrm.RDS")
-scelistrnawt <- scelistrna[-grep("S3", names(scelistrna))]
+scelistrnawt <- readRDS("~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noATAC_doublrm.RDS")
 mornawt <- do.call(cbind,scelistrnawt)
 mornawtca1do <- mornawt[,mornawt$labels=="CA1-do"]
 hvg <- getTopHVGs(mornawtca1do, n=1000)
@@ -77,9 +76,8 @@ Highly Variable Peaks are defined as the peaks that annotate for the most highly
 
 
 ```{r, eval=FALSE}
-scelistatac <- readRDS("~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noRNA_doublrm.RDS")
-names(scelistatac) <- unlist(lapply(scelistatac, function(x){strsplit(x$Sample, "/")[[1]][2]}))
-scelistatacwt <- scelistatac[-grep("S3", names(scelistatac))]
+scelistatacwt <- readRDS("~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noRNA_doublrm.RDS")
+names(scelistatacwt) <- unlist(lapply(scelistatacwt, function(x){strsplit(x$Sample, "/")[[1]][2]}))
 
 GRangesFromPeaks <- function(peaks, sep=":|-")
 {
