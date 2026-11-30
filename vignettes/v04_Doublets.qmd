@@ -55,7 +55,7 @@ scelist <- lapply(scelist, function(sce)
                                     c("SingleR", "Azimuth", "Azimuth_filteredCells", "SingleR_filteredCells"))]
     colData(sce) <- colData(sce)[, -13] ## 13 is a duplicated barcode col
     sce$condition <- ifelse( length(grep("SD", sce$sample.id))!=0, "SD", "CTRL")
-    sce$genotype <- ifelse( length(grep("S3", sce$sample.id))!=0, "S3", "WT")
+    sce$genotype <- "WT"
     
     sce$replicate <- strsplit(x=sce$sample.id[1], "_")[[1]][1]
     sce
@@ -150,11 +150,9 @@ vlns <- lapply(scelistdo, function(sce)
     gg 
 })
 
-idxs3 <- grep("_S3$", names(vlns))
-idxs3sd <- grep("_S3SD$", names(vlns))
 idxsd <- grep("_SD$", names(vlns))
 idxwt <- grep("_WT$", names(vlns))
-idxordlist <- c(idxs3, idxs3sd, idxsd, idxwt)
+idxordlist <- c(idxsd, idxwt)
 ggpubr::ggarrange(plotlist=vlns[idxordlist], ncol=3)
 ```
 
