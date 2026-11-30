@@ -264,8 +264,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <details>
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">999</span>)</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>scelistrna <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="st">"~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noATAC_doublrm.RDS"</span>)</span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>scelistrnawt <span class="ot">&lt;-</span> scelistrna[<span class="sc">-</span><span class="fu">grep</span>(<span class="st">"S3"</span>, <span class="fu">names</span>(scelistrna))]</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>scelistrnawt <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="st">"~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noATAC_doublrm.RDS"</span>)</span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>mornawt <span class="ot">&lt;-</span> <span class="fu">do.call</span>(cbind,scelistrnawt)</span>
 <span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>mornawtca1do <span class="ot">&lt;-</span> mornawt[,mornawt<span class="sc">$</span>labels<span class="sc">==</span><span class="st">"CA1-do"</span>]</span>
 <span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>hvg <span class="ot">&lt;-</span> <span class="fu">getTopHVGs</span>(mornawtca1do, <span class="at">n=</span><span class="dv">1000</span>)</span>
@@ -285,9 +284,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <details>
 <summary>Code</summary>
-<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>scelistatac <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="st">"~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noRNA_doublrm.RDS"</span>)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(scelistatac) <span class="ot">&lt;-</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(scelistatac, <span class="cf">function</span>(x){<span class="fu">strsplit</span>(x<span class="sc">$</span>Sample, <span class="st">"/"</span>)[[<span class="dv">1</span>]][<span class="dv">2</span>]}))</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>scelistatacwt <span class="ot">&lt;-</span> scelistatac[<span class="sc">-</span><span class="fu">grep</span>(<span class="st">"S3"</span>, <span class="fu">names</span>(scelistatac))]</span>
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>scelistatacwt <span class="ot">&lt;-</span> <span class="fu">readRDS</span>(<span class="st">"~/Downloads/multiome_data/data/scelist_SR_dbl_signacfilt_dimred_noRNA_doublrm.RDS"</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">names</span>(scelistatacwt) <span class="ot">&lt;-</span> <span class="fu">unlist</span>(<span class="fu">lapply</span>(scelistatacwt, <span class="cf">function</span>(x){<span class="fu">strsplit</span>(x<span class="sc">$</span>Sample, <span class="st">"/"</span>)[[<span class="dv">1</span>]][<span class="dv">2</span>]}))</span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>GRangesFromPeaks <span class="ot">&lt;-</span> <span class="cf">function</span>(peaks, <span class="at">sep=</span><span class="st">":|-"</span>)</span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>{</span>
