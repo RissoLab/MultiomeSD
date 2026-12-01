@@ -9,7 +9,6 @@ reshapeSEDEscan2 <- function(se, details=NULL)
     se$replicate <- unlist(lapply(rc, function(r) r[1]))
     se$cellType <- "CA1-do"
     se$genotype <- "WT"
-    se$genotype[grep("S3", se$condition)] <- "KO"
     sd <- grep("SD", se$condition)
     se$condition <- "CTRL"
     se$condition[sd] <- "SD"
