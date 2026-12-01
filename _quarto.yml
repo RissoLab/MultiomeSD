@@ -29,16 +29,10 @@ website:
           href: vignettes/v06_DE_CA1Do.html
         - text: "DARs Wild Type CA1-do"
           href: vignettes/v07_DARs.html
-        - text: "DEGs Shank3"
-          href: vignettes/v08_DE_S3.html
-        - text: "DEGs Shank3 DeltaC CA1-do"
-          href: vignettes/v09_DE_S3_CA1Do.html
-        - text: "DARs Shank3 DeltaC CA1-do"
-          href: vignettes/v10_DARs_S3.html
         - text: "MOFA+ ATAC+RNA Analysis"
-          href: vignettes/v11_MOFA_RNA_ATAC.html
+          href: vignettes/v08_MOFA_RNA_ATAC.html
         - text: "MOFA+ RNA Analysis"
-          href: vignettes/v12_MOFA_RNA.html
+          href: vignettes/v09_MOFA_RNA.html
 
 format:
   html:
