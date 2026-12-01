@@ -11,7 +11,7 @@ editor:
 
 # About this repository
 
-This repository is part of the paper **Sleep deprivation induces 3D chromatin reorganization in CA1 pyramidal glutamatergic neurons with altered responses in Shank3 mutant mice**
+This repository is part of the paper **Sleep deprivation induces 3D chromatin reorganization in CA1 pyramidal glutamatergic neurons**
 
 ## Repository Organization
 
@@ -63,13 +63,7 @@ b Kaitlyn Ford: Center for Developmental Biology and Regenerative Medicine, Seat
 
 ## Paper Abstract
 
-Sleep disorders, which lead to sleep deprivation (SD), co-occur with neurological conditions and negatively impact the quality of life of individuals and caregivers.
-SD affects different brain regions, but its influence on different hippocampal cell types and on different levels of gene regulation remain unknown.
-Here, we investigated SD effects on gene expression, chromatin accessibility and 3D genome topology in the adult mouse hippocampus with single-cell resolution.
-We identify CA1-dorsal pyramidal glutamatergic neurons as the most affected cell type.
-We show that SD induces widespread changes in 3D genome structure, including at many genes involved in synaptic pathways, including excitation-inhibition balance, and in neurodevelopmental disorders.
-Using Shank3∆C mutant mice, an autism model that recapitulates insomnia, we reveal altered SD responses affecting specific genes and pathways.
-These findings identify candidate genes that drive SD-induced homeostatic changes, providing foundations for understanding sleep function and sleep-neurological disorder links.
+Sleep disorders, which lead to sleep deprivation (SD), co-occur with neurological conditions and negatively impact the quality of life of individuals and caregivers. SD affects different brain regions, but its influence on specific hippocampal cell types and on different levels of gene regulation remain unknown. Here, we investigated acute SD effects on gene expression, chromatin accessibility and 3D genome topology in the adult mouse hippocampus with single-cell resolution. We identify CA1-dorsal pyramidal glutamatergic neurons as the most affected cell type. We show that SD induces widespread changes in 3D genome structure, at many genes involved in synaptic pathways, including excitation-inhibition balance, and in neurodevelopmental disorders. Using Shank3∆C mutant mice, an autism model that recapitulates insomnia, we reveal altered SD responses that affect specific genes and pathways. These findings identify candidate genes that drive SD-induced homeostatic changes, providing foundations for understanding sleep function and sleep-neurological disorder links.
 
 # Introduction
 
